@@ -3030,3 +3030,8 @@ https://raw.githubusercontent.com/TheCalmBoy/proxy-collector/main/sub
 https://raw.githubusercontent.com/TheCalmBoy/proxy-collector/main/sub/mix
 https://raw.githubusercontent.com/TheCalmBoy/proxy-collector/main/sub.txt
 https://raw.githubusercontent.com/TheCalmBoy/proxy-collector/main/sub/all.txt
+https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub.txt
+https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/v2ray
+https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub/mix
+https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub
+https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub/all.txt
