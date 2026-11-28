@@ -3035,3 +3035,8 @@ https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/v2ray
 https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub/mix
 https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub
 https://raw.githubusercontent.com/satanmaker/gowave-auto-nginx/develop/sub/all.txt
+https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub
+https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub/mix
+https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/v2ray
+https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub/all.txt
+https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub.txt
