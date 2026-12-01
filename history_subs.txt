@@ -3040,3 +3040,8 @@ https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub/mix
 https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/v2ray
 https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub/all.txt
 https://raw.githubusercontent.com/Trashfallen/Mejgorod/main/sub.txt
+https://raw.githubusercontent.com/wangsendi/onesocks/main/sub/all.txt
+https://raw.githubusercontent.com/wangsendi/onesocks/main/v2ray
+https://raw.githubusercontent.com/wangsendi/onesocks/main/sub
+https://raw.githubusercontent.com/wangsendi/onesocks/main/sub.txt
+https://raw.githubusercontent.com/wangsendi/onesocks/main/sub/mix
