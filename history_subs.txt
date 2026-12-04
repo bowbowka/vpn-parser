@@ -3045,3 +3045,8 @@ https://raw.githubusercontent.com/wangsendi/onesocks/main/v2ray
 https://raw.githubusercontent.com/wangsendi/onesocks/main/sub
 https://raw.githubusercontent.com/wangsendi/onesocks/main/sub.txt
 https://raw.githubusercontent.com/wangsendi/onesocks/main/sub/mix
+https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub.txt
+https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub/all.txt
+https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub/mix
+https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub
+https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/v2ray
