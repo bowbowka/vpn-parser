@@ -3050,3 +3050,8 @@ https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub/all.txt
 https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub/mix
 https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/sub
 https://raw.githubusercontent.com/lsv5853/collected-toolbox/main/v2ray
+https://raw.githubusercontent.com/ujanglipas/vless-try/main/sub/mix
+https://raw.githubusercontent.com/ujanglipas/vless-try/main/sub/all.txt
+https://raw.githubusercontent.com/ujanglipas/vless-try/main/sub
+https://raw.githubusercontent.com/ujanglipas/vless-try/main/sub.txt
+https://raw.githubusercontent.com/ujanglipas/vless-try/main/v2ray
