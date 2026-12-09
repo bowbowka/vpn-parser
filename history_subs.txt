@@ -3070,3 +3070,8 @@ https://raw.githubusercontent.com/PPnGGn/slipstream-georules/main/sub.txt
 https://raw.githubusercontent.com/PPnGGn/slipstream-georules/main/sub/all.txt
 https://raw.githubusercontent.com/PPnGGn/slipstream-georules/main/sub
 https://raw.githubusercontent.com/PPnGGn/slipstream-georules/main/v2ray
+https://raw.githubusercontent.com/qubertuwu/whitelist/main/v2ray
+https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub/mix
+https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub
+https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub/all.txt
+https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub.txt
