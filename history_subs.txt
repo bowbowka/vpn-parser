@@ -3075,3 +3075,8 @@ https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub/mix
 https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub
 https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub/all.txt
 https://raw.githubusercontent.com/qubertuwu/whitelist/main/sub.txt
+https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub/all.txt
+https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub
+https://raw.githubusercontent.com/Outofearth/my-stared-list/main/v2ray
+https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub/mix
+https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub.txt
