@@ -3080,3 +3080,8 @@ https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub
 https://raw.githubusercontent.com/Outofearth/my-stared-list/main/v2ray
 https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub/mix
 https://raw.githubusercontent.com/Outofearth/my-stared-list/main/sub.txt
+https://raw.githubusercontent.com/zahraam111112-hash/proxy-gateway/master/v2ray
+https://raw.githubusercontent.com/zahraam111112-hash/proxy-gateway/master/sub/all.txt
+https://raw.githubusercontent.com/zahraam111112-hash/proxy-gateway/master/sub.txt
+https://raw.githubusercontent.com/zahraam111112-hash/proxy-gateway/master/sub
+https://raw.githubusercontent.com/zahraam111112-hash/proxy-gateway/master/sub/mix
