@@ -3090,3 +3090,8 @@ https://raw.githubusercontent.com/POuRIos/Echelon/main/v2ray
 https://raw.githubusercontent.com/POuRIos/Echelon/main/sub.txt
 https://raw.githubusercontent.com/POuRIos/Echelon/main/sub/all.txt
 https://raw.githubusercontent.com/POuRIos/Echelon/main/sub
+https://raw.githubusercontent.com/blueokanna/Corduit/main/v2ray
+https://raw.githubusercontent.com/blueokanna/Corduit/main/sub
+https://raw.githubusercontent.com/blueokanna/Corduit/main/sub.txt
+https://raw.githubusercontent.com/blueokanna/Corduit/main/sub/all.txt
+https://raw.githubusercontent.com/blueokanna/Corduit/main/sub/mix
