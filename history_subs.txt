@@ -3095,3 +3095,13 @@ https://raw.githubusercontent.com/blueokanna/Corduit/main/sub
 https://raw.githubusercontent.com/blueokanna/Corduit/main/sub.txt
 https://raw.githubusercontent.com/blueokanna/Corduit/main/sub/all.txt
 https://raw.githubusercontent.com/blueokanna/Corduit/main/sub/mix
+https://raw.githubusercontent.com/Juwan-Hwang/submorph/main/sub/mix
+https://raw.githubusercontent.com/Juwan-Hwang/submorph/main/sub/all.txt
+https://raw.githubusercontent.com/Juwan-Hwang/submorph/main/v2ray
+https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/sub
+https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/sub/all.txt
+https://raw.githubusercontent.com/Juwan-Hwang/submorph/main/sub.txt
+https://raw.githubusercontent.com/Juwan-Hwang/submorph/main/sub
+https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/v2ray
+https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/sub/mix
+https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/sub.txt
