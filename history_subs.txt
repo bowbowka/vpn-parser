@@ -3115,3 +3115,8 @@ https://raw.githubusercontent.com/JackEasons/github-trending/main/sub
 https://raw.githubusercontent.com/JackEasons/github-trending/main/v2ray
 https://raw.githubusercontent.com/sihambigdad45-cell/Mona/main/v2ray
 https://raw.githubusercontent.com/sihambigdad45-cell/Mona/main/sub
+https://raw.githubusercontent.com/badhope/nodepulse/main/sub/mix
+https://raw.githubusercontent.com/badhope/nodepulse/main/sub
+https://raw.githubusercontent.com/badhope/nodepulse/main/sub.txt
+https://raw.githubusercontent.com/badhope/nodepulse/main/v2ray
+https://raw.githubusercontent.com/badhope/nodepulse/main/sub/all.txt
