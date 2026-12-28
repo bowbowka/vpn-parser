@@ -3125,3 +3125,8 @@ https://raw.githubusercontent.com/ItisPedii/proxy-collector/main/sub/all.txt
 https://raw.githubusercontent.com/ItisPedii/proxy-collector/main/sub/mix
 https://raw.githubusercontent.com/ItisPedii/proxy-collector/main/v2ray
 https://raw.githubusercontent.com/ItisPedii/proxy-collector/main/sub.txt
+https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub/all.txt
+https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub
+https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub/mix
+https://raw.githubusercontent.com/uhub/awesome-kotlin/master/v2ray
+https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub.txt
