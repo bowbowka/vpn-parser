@@ -3130,3 +3130,8 @@ https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub
 https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub/mix
 https://raw.githubusercontent.com/uhub/awesome-kotlin/master/v2ray
 https://raw.githubusercontent.com/uhub/awesome-kotlin/master/sub.txt
+https://raw.githubusercontent.com/M118b113/Kalaf-plus/main/sub/mix
+https://raw.githubusercontent.com/M118b113/Kalaf-plus/main/v2ray
+https://raw.githubusercontent.com/M118b113/Kalaf-plus/main/sub
+https://raw.githubusercontent.com/M118b113/Kalaf-plus/main/sub.txt
+https://raw.githubusercontent.com/M118b113/Kalaf-plus/main/sub/all.txt
