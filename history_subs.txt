@@ -3140,3 +3140,8 @@ https://raw.githubusercontent.com/Parsa3323/Leonida/main/sub/mix
 https://raw.githubusercontent.com/Parsa3323/Leonida/main/sub.txt
 https://raw.githubusercontent.com/Parsa3323/Leonida/main/v2ray
 https://raw.githubusercontent.com/Parsa3323/Leonida/main/sub/all.txt
+https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/v2ray
+https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub.txt
+https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub/all.txt
+https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub
+https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub/mix
