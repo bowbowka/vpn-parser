@@ -3145,3 +3145,8 @@ https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub.txt
 https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub/all.txt
 https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub
 https://raw.githubusercontent.com/Quiet-Crafts/unbraid/main/sub/mix
+https://raw.githubusercontent.com/waterlens/ssconv/main/sub/mix
+https://raw.githubusercontent.com/waterlens/ssconv/main/sub/all.txt
+https://raw.githubusercontent.com/waterlens/ssconv/main/v2ray
+https://raw.githubusercontent.com/waterlens/ssconv/main/sub
+https://raw.githubusercontent.com/waterlens/ssconv/main/sub.txt
